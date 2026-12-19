@@ -6,7 +6,19 @@ A mobile-first Next.js + Tailwind launchpad for opening the real GitHub reposito
 Next.js 15 App Router, React 19, Tailwind CSS 3, TypeScript, static export to out/.
 
 ## Local development
-Run npm install, then npm run dev. Use npm run build for a production static export.
+
+Install dependencies and start the development server:
+
+```bash
+npm install
+npm run dev
+```
+
+Build the configured production output with:
+
+```bash
+npm run build
+```
 
 ## Security and truth boundaries
 This is a navigation/review interface only. It does not store GitHub credentials, call the GitHub API, claim live CI status, merge pull requests or deploy projects. All repository and check state is opened on GitHub for direct verification.
